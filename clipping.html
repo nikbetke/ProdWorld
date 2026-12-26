@@ -28,7 +28,7 @@
 <div class="intro"><p>Deine Kick stößt schon oben an und klingt trotzdem nicht laut. Schuld ist oft eine Spitze, die nur ein paar Millisekunden dauert und trotzdem bestimmt, wie weit du aufdrehen kannst. Clipping schneidet sie ab. Gewollt ist das ein Werkzeug, ungewollt ein Fehler, und beides ist derselbe Vorgang.</p></div>
 
 <h2 id="die-decke-und-was-an-ihr-passiert">Die Decke und was an ihr passiert</h2>
-<p>Digitales Audio hat am Ausgang eine größte darstellbare Zahl: <strong>0 dBFS</strong> (Dezibel bezogen auf digitale Vollaussteuerung). Ein <strong>Clipper</strong> setzt eine Decke (<strong>Ceiling</strong>). Was darunter liegt, geht unverändert durch, was darüber will, wird auf die Decke gesetzt. Aus einer runden Kuppe wird ein flaches Dach.</p>
+<p><a href="digitales-audio.html" class="wiki">Digitales Audio</a> hat am Ausgang eine größte darstellbare Zahl: <strong>0 dBFS</strong> (Dezibel bezogen auf digitale Vollaussteuerung). Ein <strong>Clipper</strong> setzt eine Decke (<strong>Ceiling</strong>). Was darunter liegt, geht unverändert durch, was darüber will, wird auf die Decke gesetzt. Aus einer runden Kuppe wird ein flaches Dach.</p>
 <p>Er entscheidet für jeden Wert einzeln, ohne Attack und ohne Release. Stell dir eine Heckenschere in fester Höhe vor: Sie schneidet, was herausragt, und lässt den Rest in Ruhe.</p>
 <p>Die flachen Dächer haben einen Preis: neue <strong>Obertöne</strong>, also Töne bei Vielfachen der Frequenz. Je schärfer die Kante, desto weiter nach oben reichen sie. Warum, erklärt <em><a href="saturator.html" class="wiki">Saturator</a></em>.</p>
 <h2 id="hart-gegen-weich">Hart gegen weich</h2>
@@ -46,7 +46,7 @@
 <p>Bei Flächen kommt <strong>Intermodulation</strong> dazu: Treffen mehrere Töne gemeinsam auf die Decke, entstehen auch Summen und Differenzen ihrer Frequenzen, und die gehören oft nicht zum Akkord.</p>
 <p>Auch die Kick ist kein Selbstläufer. Gewinn bringt das Kappen bei einer Kick mit hoher, kurzer Spitze. Ein Sample, das schon gesättigt oder geclippt ist und einen langen, gleichmäßig lauten Körper hat, verhält sich eher wie der Sub. Und mit 6 dB statt 3 gewinnst du zwar mehr, verzerrst aber deutlich stärker.</p>
 <h2 id="aliasing-und-oversampling">Aliasing und Oversampling</h2>
-<p>Digitales Audio kann nur Frequenzen bis zur halben Abtastrate darstellen, bei 48 kHz also bis 24.000 Hz. Entsteht beim Clippen etwas darüber, wird es nach unten gespiegelt und landet bei einer falschen Frequenz, im schlimmsten Fall sogar unter der gespielten Note. Das heißt <strong>Aliasing</strong><sup class="bel">[<a href="#quelle-5" title="Quelle 5">5</a>]</sup>.</p>
+<p><a href="digitales-audio.html" class="wiki">Digitales Audio</a> kann nur Frequenzen bis zur halben Abtastrate darstellen, bei 48 kHz also bis 24.000 Hz. Entsteht beim Clippen etwas darüber, wird es nach unten gespiegelt und landet bei einer falschen Frequenz, im schlimmsten Fall sogar unter der gespielten Note. Das heißt <strong>Aliasing</strong><sup class="bel">[<a href="#quelle-5" title="Quelle 5">5</a>]</sup>.</p>
 <p><strong>Oversampling</strong> heißt: Das Gerät rechnet intern mit doppelter oder höherer Abtastrate, filtert alles weg, was in der alten Rate keinen Platz hat, und rechnet zurück. Gespiegelt wird viel weniger.</p>
 <p>Die Kehrseite: Nach dem Filtern ist das Signal nicht mehr sauber an der Decke gedeckelt. Das flache Dach brauchte hohe Obertöne, und ohne sie schwingt die Kurve über. Auch ohne Oversampling liegt die Welle <strong>zwischen</strong> den Messpunkten höher als diese selbst (<strong>Inter-Sample-Peak</strong>, <strong>True Peak</strong> ist der Wert inklusive dieser Stellen). Ein geclipptes Signal ist also nicht automatisch sicher. Das Manual sagt es für den Glue <a href="compressor.html" class="wiki">Compressor</a> selbst: Mit Oversampling können laute Spitzen trotz Soft Clip über 0 dB gehen<sup class="bel">[<a href="#quelle-1" title="Quelle 1">1</a>]</sup>.</p>
 <h2 id="das-werkzeug-in-live-12">Das Werkzeug in Live 12</h2>
@@ -110,7 +110,7 @@
 </main>
 <aside aria-label="Steckbrief">
 <dl><div><dt>Typ</dt><dd>Konzept</dd></div><div><dt>Thema</dt><dd>Laut und fertig</dd></div><div><dt>Stand</dt><dd>25.12.2026</dd></div></dl>
-<h2>Verweist hierher</h2><ul><li><a href="clap-und-snare.html" class="wiki">Clap und Snare</a></li><li><a href="plugin-kaufratgeber.html" class="wiki">Plugin-Kaufratgeber</a></li><li><a href="verzerrungsarten-im-vergleich.html" class="wiki">Verzerrungsarten im Vergleich</a></li></ul>
+<h2>Verweist hierher</h2><ul><li><a href="clap-und-snare.html" class="wiki">Clap und Snare</a></li><li><a href="digitales-audio.html" class="wiki">Digitales Audio</a></li><li><a href="plugin-kaufratgeber.html" class="wiki">Plugin-Kaufratgeber</a></li><li><a href="verzerrungsarten-im-vergleich.html" class="wiki">Verzerrungsarten im Vergleich</a></li></ul>
 </aside>
 </div>
 <script src="suchindex.js"></script>
